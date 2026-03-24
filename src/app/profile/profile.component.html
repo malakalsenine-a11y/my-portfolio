@@ -1,0 +1,34 @@
+<!-- Task 1 -->
+
+<p *ngIf="isLoggedIn"> Welcome Back, Malak</p>
+
+<p *ngIf="!isLoggedIn"> Please Log In</p>
+
+<button (click)="toggleLogin()"> Toggle Login</button>
+
+<br>
+<br>
+<!-- Task 2 -->
+
+<h3>My Skills: </h3>
+
+<ul>
+    <li *ngFor="let skill of skills; let i = index">
+  
+    {{ i + 1 }}. {{ skill }}
+
+</li>
+
+</ul>
+
+<!-- Task 3 -->
+
+<div [ngSwitch]="userRole">
+
+    <p *ngSwitchCase=" 'admin' "> Admin Panel </p>
+    <p *ngSwitchCase=" 'editor' "> Editor Access </p>
+    <p *ngSwitchCase=" 'viewer' "> View Only </p>
+
+    <p *ngSwitchDefault> Unknown Role</p>
+
+</div>
